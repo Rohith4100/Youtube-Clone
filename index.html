@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <title>Youtube.com Clone</title>
+
+  <!--css files-->
+  <link rel="stylesheet" href="youtube-css/video.css">
+  <link rel="stylesheet" href="youtube-css/header.css">
+  <link rel="stylesheet" href="youtube-css/general.css">
+  <link rel="stylesheet" href="youtube-css/sidebar.css">
+</head>
+
+<body>
+  <header id="head-secton">
+    <!--header section-->
+
+    <div class="header">
+
+      <!--left-section-->
+
+      <div class="left-section">
+        <div class="three-line">
+          <img src="icons/hamburger-menu.svg" height="50px" width="50px" alt="three-line">
+        </div>
+        <div class="youtube-logo">
+          <img height="50px" src="icons/youtube-logo.svg">
+        </div>
+      </div>
+
+      <!--middle-section-->
+
+      <div class="middle-section">
+        <input class="search" type="text" placeholder="Search">
+
+        <button class="search-button">
+          <img src="icons/search.svg" height="60px">
+          <div class="tool-tip">search</div>
+        </button>
+
+        <button class="mic-button">
+          <img src="icons/voice-search-icon.svg">
+          <div class="tool-tip">voice search</div>
+        </button>
+      </div>
+
+      <!--right-section-->
+
+      <div class="right-section">
+
+        <!--upload-icon-->
+        <div class="upload-icon">
+          <img src="icons/upload.svg" height="70px">
+          <div class="tool-tip">upload</div>
+        </div>
+
+        <!--youtube-app-icon-->
+        <div class="youtube-app">
+          <img src="icons/youtube-apps.svg" height="70px">
+          <div class="tool-tip">YouTube Apps</div>
+        </div>
+
+        <!--notification-icon-->
+        <div class="notification-icon">
+          <img src="icons/notifications.svg" height="70px">
+          <div class="notification-count">5</div>
+          <div class="tool-tip">notifications</div>
+        </div>
+
+        <!--profile-picture-->
+        <div class="profile">
+          <img src="channel-pictures/my-channel.jpeg" class="account" height="70px">
+          <div class="tool-tip">Switch Account</div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!--sidebar-->
+
+  <nav class="sidebar">
+    <div class="sidebar-content">
+      <img src="icons/home.svg">
+      <div>Home</div>
+    </div>
+    <div class="sidebar-content">
+      <img src="icons/explore.svg">
+      <div>Explore</div>
+    </div>
+    <div class="sidebar-content">
+      <img src="icons/subscriptions.svg">
+      <div>Subscriptions</div>
+    </div>
+    <div class="sidebar-content">
+      <img src="icons/originals.svg">
+      <div>originals</div>
+    </div>
+    <div class="sidebar-content">
+      <img src="icons/youtube-music.svg">
+      <div>Youtube Music</div>
+    </div>
+    <div class="sidebar-content">
+      <img src="icons/library.svg">
+      <div>Library</div>
+    </div>
+  </nav>
+
+
+
+
+  <!--video-section-->
+  <main id="video-section">
+    <div class="video-grid">
+      <!--video-one-->
+      <a href="https://www.youtube.com/watch?v=n2RNcPRtAiY">
+        <div class="div">
+          <div class="thumbnail-row">
+            <img class="thumbnail" src="thumbnail/thumbnail-1.webp">
+            <div class="video-time">4:30</div>
+          </div>
+          <div class="vidoe-grid">
+            <div class="imj">
+              <div class="tool-tip-container">
+                <img class="cha" src="thumbnail/channel-1.jpeg" width:50px;>
+                <div class="hover-content">
+                  <img class="hover-channel" src="thumbnail/channel-1.jpeg" width:50px;>
+                  <div class="hover-text">
+                    <h2 class="channel-name">Marques Brownlee</h2>
+                    <p class="subscribers">30M subscribers</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+            <div class="tit">
+              <p class="title" href="youtube.com">
+                Talking Tech and AI with Google CEO Sundar Pichai!
+              </p>
+              <p class="author"> Marques Brownlee</p>
+              <p class="info">3.4M views · 6 months ago</p>
+            </div>
+          </div>
+        </div>
+      </a>
+      <!--video-two-->
+      <a href="https://www.youtube.com/watch?v=mP0RAo9SKZk">
+        <div class="div">
+          <div class="thumbnail-row">
+            <img class="thumbnail" src="thumbnail/thumbnail-2.webp">
+            <div class="video-time">9:22</div>
+          </div>
+          <div class="vidoe-grid">
+
+            <div class="imj">
+              <div class="tool-tip-container">
+                <img class="cha" src="thumbnail/channel-2.jpeg" width:50px;>
+                <div class="hover-content">
+                  <img class="hover-channel" src="thumbnail/channel-2.jpeg" width:50px;>
+                  <div class="hover-text">
+                    <h2 class="channel-name">Markiplier</h2>
+                    <p class="subscribers">73M subscribers</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="tit">
+              <p class="title">
+                Try Not To Laugh Challenge #9
+              </p>
+              <p class="author"> Markiplier</p>
+              <p class="info">19M views · 4 years ago</p>
+            </div>
+          </div>
+        </div>
+      </a>
+
+      <!--video-three-->
+      <a href="https://www.youtube.com/watch?v=FgjPQQeTh1w">
+        <div class="div">
+          <div class="thumbnail-row">
+            <img class="thumbnail" src="thumbnail/thumbnail-3.webp">
+            <div class="video-time">6:56</div>
+          </div>
+          <div class="vidoe-grid">
+            <div class="imj">
+              <div class="tool-tip-container">
+                <img class="cha" src="thumbnail/channel-3.jpeg" width:50px;>
+                <div class="hover-content">
+                  <img class="hover-channel" src="thumbnail/channel-3.jpeg" width:50px;>
+                  <div class="hover-text">
+                    <h2 class="channel-name">SSSniperWolf</h2>
+                    <p class="subscribers">35M subscribers</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tit">
+              <p class="title">
+                Crazy Tik Toks Taken Moments Before DISASTER
+              </p>
+              <p class="author"> SSSniperWolf</p>
+              <p class="info">12M views · 1 year ago</p>
+            </div>
+          </div>
+        </div>
+      </a>
+      <!--video-four-->
+      <a href="https://www.youtube.com/watch?v=094y1Z2wpJg">
+        <div class="div">
+          <div class="thumbnail-row">
+            <img class="thumbnail" src="thumbnail/thumbnail-4.webp">
+            <div class="video-time">8:30</div>
+          </div>
+          <div class="vidoe-grid">
+            <div class="imj">
+              <div class="tool-tip-container">
+                <img class="cha" src="thumbnail/channel-4.jpeg" width:50px;>
+                <div class="hover-content">
+                  <img class="hover-channel" src="thumbnail/channel-4.jpeg" width:50px;>
+                  <div class="hover-text">
+                    <h2 class="channel-name">Veritasium</h2>
+                    <p class="subscribers">18.4M subscribers</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tit">
+              <p class="title">
+                The Simplest Math Problem No One Can Solve - Collatz Conjecture
+              </p>
+              <p class="author"> Veritasium</p>
+              <p class="info">18M views · 4 months ago</p>
+            </div>
+          </div>
+        </div>
+      </a>
+      <!--video-five-->
+      <a href="https://www.youtube.com/watch?v=86CQq3pKSUw">
+        <div class="div">
+          <div class="thumbnail-row">
+            <img class="thumbnail" src="thumbnail/thumbnail-5.webp">
+            <div class="video-time">5:36</div>
+          </div>
+          <div class="vidoe-grid">
+            <div class="imj">
+              <div class="tool-tip-container">
+                <img class="cha" src="thumbnail/channel-5.jpeg" width:50px;>
+                <div class="hover-content">
+                  <img class="hover-channel" src="thumbnail/channel-5.jpeg" width:50px;>
+                  <div class="hover-text">
+                    <h2 class="channel-name">CS Dojo</h2>
+                    <p class="subscribers">1.95M subscribers</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tit">
+              <p class="title">
+                Kadane's Algorithm to Maximum Sum Subarray Problem
+              </p>
+              <p class="author"> CS Dojo</p>
+              <p class="info"> 519K views · 5 years ago </p>
+            </div>
+          </div>
+        </div>
+      </a>
+      <!--video-six-->
+      <a href="https://www.youtube.com/watch?v=yXWw0_UfSFg">
+        <div class="div">
+          <div class="thumbnail-row">
+            <img class="thumbnail" src="thumbnail/thumbnail-6.webp">
+            <div class="video-time">1:10</div>
+          </div>
+          <div class="vidoe-grid">
+            <div class="imj">
+              <div class="tool-tip-container">
+                <img class="cha" src="thumbnail/channel-6.jpeg" width:50px;>
+                <div class="hover-content">
+                  <img class="hover-channel" src="thumbnail/channel-6.jpeg" width:50px;>
+                  <div class="hover-text">
+                    <h2 class="channel-name">MrBeast</h2>
+                    <p class="subscribers">420M subscribers</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="tit">
+              <p class="title">
+                Anything You Can Fit In The Circle I’ll Pay For
+              </p>
+              <p class="author"> MrBeast</p>
+              <p class="info">141M views · 1 year ago</p>
+            </div>
+          </div>
+        </div>
+      </a>
+      <!--video-seven-->
+      <a href="https://www.youtube.com/watch?v=fNVa1qMbF9Y">
+        <div class="div">
+          <div class="thumbnail-row">
+            <img class="thumbnail" src="thumbnail/thumbnail-7.webp">
+            <div class="video-time">9:39</div>
+          </div>
+          <div class="vidoe-grid">
+            <div class="imj">
+              <div class="tool-tip-container">
+                <img class="cha" src="thumbnail/channel-7.jpeg" width:50px;>
+                <div class="hover-content">
+                  <img class="hover-channel" src="thumbnail/channel-7.jpeg" width:50px;>
+                  <div class="hover-text">
+                    <h2 class="channel-name">RealLifeLore</h2>
+                    <p class="subscribers">25.4M subscribers</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tit">
+              <p class="title">
+                Why Planes Don't Fly Over Tibet
+              </p>
+              <p class="author"> RealLifeLore</p>
+              <p class="info">6.6M views · 1 year ago </p>
+            </div>
+          </div>
+        </div>
+      </a>
+      <!--video-eight-->
+      <a href="https://www.youtube.com/watch?v=lFm4EM1juls">
+        <div class="div">
+          <div class="thumbnail-row">
+            <img class="thumbnail" src="thumbnail/thumbnail-8.webp">
+            <div class="video-time">6:50</div>
+          </div>
+          <div class="vidoe-grid">
+            <div class="imj">
+              <div class="tool-tip-container">
+                <img class="cha" src="thumbnail/channel-8.jpeg" width:50px;>
+                <div class="hover-content">
+                  <img class="hover-channel" src="thumbnail/channel-8.jpeg" width:50px;>
+                  <div class="hover-text">
+                    <h2 class="channel-name">Tech Vision</h2>
+                    <p class="subscribers">11.7M subscribers</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="tit">
+              <p class="title">
+                Inside The World's Biggest Passenger Plane
+              </p>
+              <p class="author"> Tech Vision </p>
+              <p class="info">3.7M views · 10 months ago</p>
+            </div>
+          </div>
+        </div>
+      </a>
+      <!--video-nine-->
+      <a href="https://www.youtube.com/watch?v=ixmxOlcrlUc">
+        <div class="div">
+          <div class="thumbnail-row">
+            <img class="thumbnail" src="thumbnail/thumbnail-9.webp">
+            <div class="video-time">4:30</div>
+          </div>
+          <div class="vidoe-grid">
+            <div class="imj">
+              <div class="tool-tip-container">
+                <img class="cha" src="thumbnail/channel-9.jpeg" width:50px;>
+                <div class="hover-content">
+                  <img class="hover-channel" src="thumbnail/channel-9.jpeg" width:50px;>
+                  <div class="hover-text">
+                    <h2 class="channel-name">ThenX</h2>
+                    <p class="subscribers">42.6M subscribers</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tit">
+              <p class="title">
+                The SECRET to Super Human STRENGTH
+              </p>
+              <p class="author"> ThenX</p>
+              <p class="info">
+                20M views · 3 year ago </p>
+            </div>
+          </div>
+        </div>
+      </a>
+
+      <!--video-ten-->
+      <a href="https://www.youtube.com/watch?v=R2vXbFp5C9o">
+        <div class="div">
+          <div class="thumbnail-row">
+            <img class="thumbnail" src="thumbnail/thumbnail-10.webp">
+            <div class="video-time">4:30</div>
+          </div>
+          <div class="vidoe-grid">
+            <div class="imj">
+              <div class="tool-tip-container">
+                <img class="cha" src="thumbnail/channel-10.jpeg" width:50px;>
+                <div class="hover-content">
+                  <img class="hover-channel" src="thumbnail/channel-10.jpeg" width:50px;>
+                  <div class="hover-text">
+                    <h2 class="channel-name">Business Insider</h2>
+                    <p class="subscribers">36.1M subscribers</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="tit">
+              <p class="title">
+                How The World's Largest Cruise Ship Makes 30,000 Meals Every Day
+              </p>
+              <p class="author"> Business Insider</p>
+              <p class="info">14M views · 1 year ago</p>
+            </div>
+          </div>
+        </div>
+      </a>
+      <!--video-eleven-->
+      <a href="https://www.youtube.com/watch?v=0nZuYyXET3s">
+        <div class="div">
+          <div class="thumbnail-row">
+            <img class="thumbnail" src="thumbnail/thumbnail-11.webp">
+            <div class="video-time">4:30</div>
+
+          </div>
+          <div class="vidoe-grid">
+            <div class="imj">
+              <div class="tool-tip-container">
+                <img class="cha" src="thumbnail/channel-11.jpeg" width:50px;>
+                <div class="hover-content">
+                  <img class="hover-channel" src="thumbnail/channel-11.jpeg" width:50px;>
+                  <div class="hover-text">
+                    <h2 class="channel-name">Destination Tips</h2>
+                    <p class="subscribers">15.8M subscribers</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tit">
+              <p class="title">
+                Dubai's Crazy Underwater Train and Other Things #Only in Dubai
+              </p>
+              <p class="author"> Destination Tips </p>
+              <p class="info">3M views · 1 year ago </p>
+            </div>
+          </div>
+        </div>
+      </a>
+
+      <!--video-twelve-->
+      <a href="https://www.youtube.com/watch?v=9iMGFqMmUFs">
+        <div class="div">
+          <div class="thumbnail-row">
+            <img class="thumbnail" src="thumbnail/thumbnail-12.webp">
+            <div class="video-time">4:30</div>
+          </div>
+          <div class="vidoe-grid">
+            <div class="imj">
+              <div class="tool-tip-container">
+                <img class="cha" src="thumbnail/channel-12.jpeg" width:50px;>
+                <div class="hover-content">
+                  <img class="hover-channel" src="thumbnail/channel-12.jpeg" width:50px;>
+                  <div class="hover-text">
+                    <h2 class="channel-name">TED-Ed</h2>
+                    <p class="subscribers">26.3M subscribers</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tit">
+              <p class="title">
+                What would happen if you didn’t drink water? - Mia Nacamulli
+              </p>
+              <p class="author"> TED-Ed</p>
+              <p class="info">12M views · 5 years ago </p>
+            </div>
+          </div>
+        </div>
+      </a>
+    </div>
+  </main>
+</body>
+
+</html>

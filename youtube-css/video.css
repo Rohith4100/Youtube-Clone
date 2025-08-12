@@ -1,0 +1,169 @@
+.thumbnail {
+  width: 100%;
+
+}
+
+.search {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.title {
+  margin: 0;
+  margin-bottom: 12px;
+
+  font-weight: 500;
+
+}
+
+@media (min-width: 1300px) and (max-width: 2720px) {
+  .title {
+    font-size: 32px;
+    line-height: 35px;
+  }
+
+  .info {
+    font-size: 30px;
+    line-height: 40px;
+  }
+
+  .author {
+    font-size: 25px;
+    margin-bottom: 8px;
+  }
+
+  .video-grid {
+    margin-left: 150px;
+  }
+}
+
+@media (max-width: 1299px) {
+  .title {
+    font-size: 26px;
+    line-height: 30px;
+  }
+
+  .info {
+    font-size: 23px;
+    line-height: 40px;
+  }
+
+  .author {
+    font-size: 20px;
+    margin-bottom: 8px;
+  }
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(600px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+  column-gap: 16px;
+  row-gap: 30px;
+  margin-top: 25px;
+
+}
+
+.author {
+  color: rgb(96, 96, 96);
+}
+
+.info {
+
+  color: rgb(96, 96, 96);
+}
+
+.vidoe-grid {
+  padding-top: 10px;
+  display: grid;
+  row-gap: 3px;
+  grid-template-columns: 85px 1fr;
+}
+
+.cha {
+  width: 70px;
+  border-radius: 350px;
+  padding-right: 0px;
+}
+
+.imj {
+  position: relative;
+}
+
+.hover-content {
+  z-index: 1;
+  background-color: white;
+  border-radius: 15px;
+  position: absolute;
+  display: flex;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.15s, box-shadow 0.2s;
+}
+
+
+
+.hover-text {
+  position: absolute;
+  top: 10px;
+  left: 160px;
+  right: 80px;
+  flex: 1;
+}
+
+
+  .hover-content {
+    width: 600px;
+    height: 200px;
+  }
+
+  .hover-channel {
+    top: 45px;
+    left: 30px;
+    height: 100px;
+    border-radius: 500px;
+    position: absolute;
+  }
+
+
+
+.tool-tip-container:hover .hover-content {
+  opacity: 1;
+  box-shadow: black 1px 2px 8px;
+}
+
+@media (min-width: 2720px) {
+  .video-grid{
+    margin-top: 40px;
+  margin-left: 520px;
+  flex-direction: column;
+  grid-template-columns: repeat(auto-fit, minmax(650px, 1fr));
+  }
+}
+
+
+
+
+
+
+
+
+.thumbnail-row {
+  margin-bottom: 12px;
+  margin-top: 5px;
+  position: relative;
+  z-index: 0;
+}
+
+.video-time {
+  font-size: 25px;
+  background-color: black;
+  color: white;
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  padding: 4px 7px;
+  font-weight: 400;
+  border-radius: 5px;
+}

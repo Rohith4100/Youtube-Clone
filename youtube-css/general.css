@@ -1,0 +1,56 @@
+p {
+  font-family: roboto, arial;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+body {
+  font-family: roboto, arial;
+  margin-top: 20px;
+}
+div{
+  font-family: Arial, Helvetica, sans-serif;
+}
+@media (max-width: 1300px) {
+  body {
+    padding-top: 80px;
+    padding-left: 15px;
+    padding-right: 15px;
+    background-color: rgb(245, 244, 244);
+  }
+
+}
+
+@media (min-width:1300px) {
+  body {
+    margin-left: 0px;
+    padding-top: 80px;
+    padding-left: 15px;
+    padding-right: 0px;
+    background-color: rgb(245, 244, 244);
+  }
+
+  div {
+    font-family: roboto, arial;
+    font-size: 25px;
+  }
+}
+
+@media (min-width:2999px) {
+  body {
+    margin: 0px;
+    padding-top: 90px;
+    background-color: rgb(245, 244, 244);
+  }
+
+  div {
+    font-family: roboto, arial;
+    font-size: 23px;
+  }
+
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
